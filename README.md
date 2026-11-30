@@ -45,7 +45,6 @@ python run.py --model uiu --dense-images /path/to/images --dense-masks /path/to/
 
 Use `--policy native_025` to evaluate the same candidates with the detector scores. The script reports TP, FP, FN, precision, recall, and point AP using one-to-one matching within three original-image pixels. Each image uses the frozen configuration for its held-out fold.
 
-The release covers inference and Dense463 point evaluation with frozen configurations. Detector retraining, calibrator fitting, box AP and the IST-A transfer analysis are outside the scope of this package.
 
 ## Citation
 
