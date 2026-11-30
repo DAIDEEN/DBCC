@@ -37,7 +37,7 @@ The output contains candidate centers in original image coordinates and confiden
 
 ## Dense463 evaluation
 
-Download the DenseSIRST images and target masks from the dataset authors. Use the filenames and fold assignments in `splits/dense463.json`.
+Download the DenseSIRST images and target masks from [dense463.zip from Baidu Netdisk](https://pan.baidu.com/s/1gkX5Cv2tToylqDvqsm3z2w?pwd=an64) using extraction code `an64`. Use the filenames and fold assignments in `splits/dense463.json`.
 
 ```sh
 python run.py --model uiu --dense-images /path/to/images --dense-masks /path/to/masks --policy mixed_tradeoff
